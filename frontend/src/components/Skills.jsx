@@ -18,15 +18,38 @@ export default function Skills() {
       ]
     },
     {
-      title: 'Technical Skills & Tools',
-      // badge: 'TOOLS & TECH',
-      // badgeType: 'info',
+      title: 'Manual Testing',
+      badge: 'TOOLS & TECH',
+      badgeType: 'info',
       skills: [
-        'Test Scenario Creation',
-        'Test Case Design & Execution',
-        'Defect Reporting & Tracking',
         'SDLC',
         'STLC',
+        'Test Scenario Creation',
+        'Test Case Design & Execution',
+        'Defect Reporting',
+
+        'Smoke Testing',
+        'Sanity Testing',
+        'Regression Testing',
+      ]
+    },
+    {
+      title: 'Automation Testing',
+      badge: 'TOOLS & TECH',
+      badgeType: 'info',
+      skills: [
+        'Selenium WebDriver',
+        'TestNG',
+        'Junit',
+        'Java',
+        'Javascript',
+        'Maven',
+        'Page Object Model',
+        'Playwright',
+        'Performance Testing',
+
+        'API Testing',
+        'Sql',
         'Git & GitHub'
       ]
     }
