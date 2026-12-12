@@ -1,6 +1,6 @@
 import React from 'react';
 import './About.css';
-import resumeFile from '../assets/ASWAJITH_PP.pdf';
+import resumeFile from '../assets/ASWAJITH PP.pdf';
 
 export default function About() {
   return (
@@ -18,7 +18,7 @@ export default function About() {
 
             <p className="bio">
               BCA Graduate specializing in <strong>Software Quality Assurance & Testing</strong>. Skilled in
-              <strong> Manual Testing</strong>,
+              <strong> Manual Testing & Automation Testing</strong>,
               Test Case Design. Experienced in validating web applications, executing regression test suites, uncovering edge-case bugs, and ensuring flawless user experiences.
             </p>
 
