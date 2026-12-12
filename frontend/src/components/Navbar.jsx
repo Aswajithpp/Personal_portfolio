@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import './Navbar.css';
-import resumeFile from '../assets/ASWAJITH_PP.pdf';
-
+import resumeFile from '../assets/ASWAJITH PP.pdf';
 export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
